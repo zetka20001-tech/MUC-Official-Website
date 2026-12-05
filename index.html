@@ -1,186 +1,638 @@
 <!DOCTYPE html>
 <html lang="ru">
-<head> 
+<head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#101820">
+<meta name="description" content="Молодёжный универсальный центр — пространство для развития, общения, творчества, спорта и общественной деятельности.">
 <title>МУЦ — Молодёжный универсальный центр</title>
  
 <style>
-:root{
-  --bg:#101820;
-  --surface:#172630;
-  --surface2:#1D303A;
-  --yellow:#FFD21C;
-  --white:#F4F1E8;
-  --muted:#AEB9BE;
-  --sea:#426B70;
-  --olive:#66734C;
-  --border:rgba(255,210,28,.2);
-}
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:115px}
-body{background:var(--bg);color:var(--white);font-family:Arial,sans-serif;line-height:1.65}
-a{color:inherit;text-decoration:none}
-.container{width:min(1160px,90%);margin:auto}
- 
-header{
- <img scr="logo.png" alt="Логотип МУЦ" сlass="logo">
-  position:sticky;top:0;z-index:100;
-  background:rgba(16,24,32,.97);
-  backdrop-filter:blur(16px);
-  border-bottom:1px solid var(--border)
-}
-.header-inner{
-  min-height:82px;display:flex;align-items:center;
-  justify-content:space-between;gap:25px
-}
-.brand{display:flex;align-items:center;gap:13px;flex-shrink:0}
-.brand img{width:54px;height:54px;object-fit:contain}
-.brand-title{font-size:22px;font-weight:900;letter-spacing:1px;line-height:1.2}
-.brand-subtitle{display:block;color:var(--muted);font-size:9px;letter-spacing:1.2px;margin-top:5px;font-weight:600}
- 
-nav{display:flex;align-items:center;justify-content:flex-end;gap:5px;flex-wrap:wrap}
-nav a{
-  padding:9px 13px;border:1px solid transparent;border-radius:5px;
-  color:var(--muted);font-size:13px;font-weight:700;
-  transition:color .25s,background .25s,border-color .25s
-}
-nav a:hover{color:var(--yellow);background:rgba(255,210,28,.06);border-color:rgba(255,210,28,.3)}
-nav a.active{
-  color:var(--yellow);border-color:var(--yellow);
-  background:rgba(255,210,28,.09);
-  box-shadow:0 0 14px rgba(255,210,28,.08)
+:root {
+  --bg: #101820;
+  --surface: #172630;
+  --surface2: #1D303A;
+  --yellow: #FFD21C;
+  --white: #F4F1E8;
+  --muted: #AEB9BE;
+  --sea: #426B70;
+  --olive: #66734C;
+  --border: rgba(255,210,28,.2);
 }
  
-section{padding:90px 0;scroll-margin-top:110px}
-.eyebrow{color:var(--yellow);text-transform:uppercase;letter-spacing:3px;font-size:12px;font-weight:800;margin-bottom:20px}
-.yellow{color:var(--yellow)}
-.section-heading{margin-bottom:38px;max-width:760px}
-.section-heading h2{font-size:clamp(30px,5vw,46px);line-height:1.15;margin-bottom:16px}
-.section-heading p{color:var(--muted);font-size:16px}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
  
-.hero{
-  min-height:620px;display:flex;align-items:center;position:relative;overflow:hidden;
-  background:radial-gradient(ellipse at 85% 40%,rgba(66,107,112,.35),transparent 40%),linear-gradient(120deg,#101820 50%,#172C35)
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 115px;
 }
-.hero:after{
-  content:"МУЦ";position:absolute;right:-15px;bottom:-100px;
-  font-size:clamp(180px,32vw,390px);font-weight:900;
-  color:rgba(244,241,232,.025);pointer-events:none
-}
-.hero-content{max-width:760px;padding:100px 0;position:relative;z-index:1}
-h1{font-size:clamp(42px,7vw,76px);line-height:1.05;margin-bottom:25px;letter-spacing:-2px}
-.hero p{max-width:610px;color:var(--muted);font-size:18px;margin-bottom:32px}
-.buttons{display:flex;gap:14px;flex-wrap:wrap}
-.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 23px;border-radius:5px;font-weight:800;transition:.25s;border:1px solid transparent}
-.btn-yellow{background:var(--yellow);color:var(--bg)}
-.btn-yellow:hover{background:var(--white);transform:translateY(-2px)}
-.btn-outline{border-color:var(--yellow);color:var(--yellow)}
-.btn-outline:hover{background:var(--yellow);color:var(--bg)}
  
-.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:45px;align-items:center}
-.about-text p{color:var(--muted);margin-bottom:17px;font-size:16px}
-.about-art{
-  min-height:310px;border-radius:10px;border:1px solid var(--border);
-  background:radial-gradient(circle at 70% 30%,rgba(102,115,76,.35),transparent 35%),linear-gradient(145deg,var(--surface2),var(--sea));
-  display:flex;align-items:center;justify-content:center;text-align:center;padding:30px
+body {
+  background: var(--bg);
+  color: var(--white);
+  font-family: Arial, sans-serif;
+  line-height: 1.65;
 }
-.about-art strong{display:block;color:var(--yellow);font-size:58px;line-height:1}
-.about-art span{display:block;margin-top:14px;letter-spacing:2px;font-size:12px}
  
-.features,.admission{background:var(--surface)}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.card{
-  background:linear-gradient(145deg,var(--surface2),#192A32);
-  border:1px solid rgba(244,241,232,.09);border-top:3px solid var(--olive);
-  border-radius:9px;padding:28px;transition:.25s
+a {
+  color: inherit;
+  text-decoration: none;
 }
-.card:hover{transform:translateY(-5px);border-top-color:var(--yellow);box-shadow:0 12px 30px rgba(0,0,0,.2)}
-.card-icon{
-  width:54px;height:54px;display:flex;align-items:center;justify-content:center;
-  background:rgba(255,210,28,.1);border:1px solid rgba(255,210,28,.2);
-  border-radius:8px;font-size:27px;margin-bottom:21px
-}
-.card h3{font-size:19px;margin-bottom:11px;color:var(--yellow)}
-.card p{color:var(--muted);font-size:14px;line-height:1.7}
  
-.cadet-section{
-  background:radial-gradient(ellipse at 100% 0%,rgba(66,107,112,.18),transparent 45%),var(--bg)
+.container {
+  width: min(1160px, 90%);
+  margin: auto;
 }
-.cadet-intro{max-width:850px;color:var(--muted);font-size:17px;margin-bottom:28px}
-.cadet-skills{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin:30px 0 38px}
-.skill{
-  background:linear-gradient(130deg,var(--surface),var(--surface2));
-  border:1px solid var(--border);border-radius:8px;padding:21px;
-  display:flex;align-items:center;gap:13px;font-weight:700;transition:.2s
-}
-.skill:hover{border-color:var(--yellow);transform:translateY(-3px)}
-.skill span{font-size:27px;flex-shrink:0}
-.cadet-description{
-  background:var(--surface);border-left:4px solid var(--yellow);
-  border-radius:6px;padding:30px;margin-bottom:25px
-}
-.cadet-description p{color:var(--muted);margin-bottom:16px;font-size:15px}
-.cadet-description p:last-child{margin-bottom:0}
-.mission{
-  margin-top:25px;padding:28px;border:1px solid var(--border);
-  border-radius:8px;background:linear-gradient(120deg,var(--surface),rgba(66,107,112,.18))
-}
-.mission p{color:var(--yellow);font-size:19px;font-weight:700}
  
-.news{background:var(--bg)}
-.news-placeholder{
-  min-height:190px;border:1px dashed var(--border);border-radius:9px;
-  display:flex;align-items:center;justify-content:center;text-align:center;
-  padding:30px;color:var(--muted);
-  background:linear-gradient(145deg,var(--surface),var(--surface2))
-}
-.news-icon{
-  width:58px;height:58px;margin:0 auto 15px;display:flex;
-  align-items:center;justify-content:center;border-radius:50%;
-  background:rgba(255,210,28,.1);color:var(--yellow);font-size:27px
-}
-.news-placeholder strong{color:var(--white);font-size:17px}
+/* ШАПКА */
  
-.admission-box{
-  background:radial-gradient(circle at 100% 0%,rgba(66,107,112,.35),transparent 45%),var(--surface2);
-  border:1px solid var(--border);border-radius:12px;
-  padding:clamp(28px,6vw,55px);
-  display:flex;align-items:center;justify-content:space-between;gap:35px
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(16,24,32,.97);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--border);
 }
-.admission-box h2{font-size:clamp(29px,5vw,43px);margin-bottom:15px}
-.admission-box p{color:var(--muted);max-width:580px}
-.admission-action{flex-shrink:0}
  
-footer{padding:30px 0;border-top:1px solid var(--border);background:#0B1218}
-.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
-.footer-brand{font-weight:900;color:var(--yellow);font-size:20px}
-footer p{color:var(--muted);font-size:13px}
- 
-@media(max-width:900px){
-  .header-inner{padding:14px 0;align-items:flex-start;flex-direction:column}
-  nav{justify-content:flex-start;gap:5px}
-  .about-grid{grid-template-columns:1fr}
-  .cards{grid-template-columns:repeat(2,1fr)}
-  .cadet-skills{grid-template-columns:repeat(2,1fr)}
-  .admission-box{align-items:flex-start;flex-direction:column}
+.header-inner {
+  min-height: 82px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
 }
-@media(max-width:560px){
-  section{padding:65px 0}
-  .hero{min-height:560px}
-  .hero-content{padding:75px 0}
-  .hero p{font-size:16px}
-  .cards,.cadet-skills{grid-template-columns:1fr}
-  nav{gap:4px}
-  nav a{font-size:12px;padding:8px 10px}
-  .brand img{width:47px;height:47px}
-  .brand-title{font-size:20px}
-  .skill{padding:17px}
-  .cadet-description{padding:21px}
-  .mission p{font-size:17px}
-  .admission-action{width:100%}
-  .admission-action .btn{width:100%;text-align:center}
+ 
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  flex-shrink: 0;
+}
+ 
+.brand img {
+  width: 58px;
+  height: 58px;
+  object-fit: contain;
+  display: block;
+}
+ 
+.brand-title {
+  font-size: 22px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  line-height: 1.2;
+}
+ 
+.brand-subtitle {
+  display: block;
+  color: var(--muted);
+  font-size: 9px;
+  letter-spacing: 1.2px;
+  margin-top: 5px;
+  font-weight: 600;
+}
+ 
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+ 
+nav a {
+  padding: 9px 13px;
+  border: 1px solid transparent;
+  border-radius: 5px;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 700;
+  transition: color .25s, background .25s, border-color .25s;
+}
+ 
+nav a:hover {
+  color: var(--yellow);
+  background: rgba(255,210,28,.06);
+  border-color: rgba(255,210,28,.3);
+}
+ 
+nav a.active {
+  color: var(--yellow);
+  border-color: var(--yellow);
+  background: rgba(255,210,28,.09);
+  box-shadow: 0 0 14px rgba(255,210,28,.08);
+}
+ 
+/* ОБЩИЕ СЕКЦИИ */
+ 
+section {
+  padding: 90px 0;
+  scroll-margin-top: 110px;
+}
+ 
+.eyebrow {
+  color: var(--yellow);
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 12px;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+ 
+.yellow {
+  color: var(--yellow);
+}
+ 
+.section-heading {
+  margin-bottom: 38px;
+  max-width: 760px;
+}
+ 
+.section-heading h2 {
+  font-size: clamp(30px,5vw,46px);
+  line-height: 1.15;
+  margin-bottom: 16px;
+}
+ 
+.section-heading p {
+  color: var(--muted);
+  font-size: 16px;
+}
+ 
+/* ГЛАВНЫЙ ЭКРАН */
+ 
+.hero {
+  min-height: 620px;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 85% 40%,rgba(66,107,112,.35),transparent 40%),
+    linear-gradient(120deg,#101820 50%,#172C35);
+}
+ 
+.hero:after {
+  content: "МУЦ";
+  position: absolute;
+  right: -15px;
+  bottom: -100px;
+  font-size: clamp(180px,32vw,390px);
+  font-weight: 900;
+  color: rgba(244,241,232,.025);
+  pointer-events: none;
+}
+ 
+.hero-content {
+  max-width: 760px;
+  padding: 100px 0;
+  position: relative;
+  z-index: 1;
+}
+ 
+h1 {
+  font-size: clamp(42px,7vw,76px);
+  line-height: 1.05;
+  margin-bottom: 25px;
+  letter-spacing: -2px;
+}
+ 
+.hero p {
+  max-width: 610px;
+  color: var(--muted);
+  font-size: 18px;
+  margin-bottom: 32px;
+}
+ 
+.buttons {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+ 
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 23px;
+  border-radius: 5px;
+  font-weight: 800;
+  transition: .25s;
+  border: 1px solid transparent;
+}
+ 
+.btn-yellow {
+  background: var(--yellow);
+  color: var(--bg);
+}
+ 
+.btn-yellow:hover {
+  background: var(--white);
+  transform: translateY(-2px);
+}
+ 
+.btn-outline {
+  border-color: var(--yellow);
+  color: var(--yellow);
+}
+ 
+.btn-outline:hover {
+  background: var(--yellow);
+  color: var(--bg);
+}
+ 
+/* О ЦЕНТРЕ */
+ 
+.about-grid {
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  gap: 45px;
+  align-items: center;
+}
+ 
+.about-text p {
+  color: var(--muted);
+  margin-bottom: 17px;
+  font-size: 16px;
+}
+ 
+.about-art {
+  min-height: 310px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background:
+    radial-gradient(circle at 70% 30%,rgba(102,115,76,.35),transparent 35%),
+    linear-gradient(145deg,var(--surface2),var(--sea));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 30px;
+}
+ 
+.about-art strong {
+  display: block;
+  color: var(--yellow);
+  font-size: 58px;
+  line-height: 1;
+}
+ 
+.about-art span {
+  display: block;
+  margin-top: 14px;
+  letter-spacing: 2px;
+  font-size: 12px;
+}
+ 
+/* НАПРАВЛЕНИЯ */
+ 
+.features,
+.admission {
+  background: var(--surface);
+}
+ 
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+}
+ 
+.card {
+  background: linear-gradient(145deg,var(--surface2),#192A32);
+  border: 1px solid rgba(244,241,232,.09);
+  border-top: 3px solid var(--olive);
+  border-radius: 9px;
+  padding: 28px;
+  transition: .25s;
+}
+ 
+.card:hover {
+  transform: translateY(-5px);
+  border-top-color: var(--yellow);
+  box-shadow: 0 12px 30px rgba(0,0,0,.2);
+}
+ 
+.card-icon {
+  width: 54px;
+  height: 54px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255,210,28,.1);
+  border: 1px solid rgba(255,210,28,.2);
+  border-radius: 8px;
+  font-size: 27px;
+  margin-bottom: 21px;
+}
+ 
+.card h3 {
+  font-size: 19px;
+  margin-bottom: 11px;
+  color: var(--yellow);
+}
+ 
+.card p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+ 
+/* КАДЕТЫ */
+ 
+.cadet-section {
+  background:
+    radial-gradient(ellipse at 100% 0%,rgba(66,107,112,.18),transparent 45%),
+    var(--bg);
+}
+ 
+.cadet-intro {
+  max-width: 850px;
+  color: var(--muted);
+  font-size: 17px;
+  margin-bottom: 28px;
+}
+ 
+.cadet-skills {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 15px;
+  margin: 30px 0 38px;
+}
+ 
+.skill {
+  background: linear-gradient(130deg,var(--surface),var(--surface2));
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 21px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  font-weight: 700;
+  transition: .2s;
+}
+ 
+.skill:hover {
+  border-color: var(--yellow);
+  transform: translateY(-3px);
+}
+ 
+.skill span {
+  font-size: 27px;
+  flex-shrink: 0;
+}
+ 
+.cadet-description {
+  background: var(--surface);
+  border-left: 4px solid var(--yellow);
+  border-radius: 6px;
+  padding: 30px;
+  margin-bottom: 25px;
+}
+ 
+.cadet-description p {
+  color: var(--muted);
+  margin-bottom: 16px;
+  font-size: 15px;
+}
+ 
+.cadet-description p:last-child {
+  margin-bottom: 0;
+}
+ 
+.mission {
+  margin-top: 25px;
+  padding: 28px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: linear-gradient(120deg,var(--surface),rgba(66,107,112,.18));
+}
+ 
+.mission p {
+  color: var(--yellow);
+  font-size: 19px;
+  font-weight: 700;
+}
+ 
+/* НОВОСТИ */
+ 
+.news {
+  background: var(--bg);
+}
+ 
+.news-placeholder {
+  min-height: 190px;
+  border: 1px dashed var(--border);
+  border-radius: 9px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 30px;
+  color: var(--muted);
+  background: linear-gradient(145deg,var(--surface),var(--surface2));
+}
+ 
+.news-icon {
+  width: 58px;
+  height: 58px;
+  margin: 0 auto 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: rgba(255,210,28,.1);
+  color: var(--yellow);
+  font-size: 27px;
+}
+ 
+.news-placeholder strong {
+  color: var(--white);
+  font-size: 17px;
+}
+ 
+/* ПОСТУПЛЕНИЕ */
+ 
+.admission-box {
+  background:
+    radial-gradient(circle at 100% 0%,rgba(66,107,112,.35),transparent 45%),
+    var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: clamp(28px,6vw,55px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 35px;
+}
+ 
+.admission-box h2 {
+  font-size: clamp(29px,5vw,43px);
+  margin-bottom: 15px;
+}
+ 
+.admission-box p {
+  color: var(--muted);
+  max-width: 580px;
+}
+ 
+.admission-action {
+  flex-shrink: 0;
+}
+ 
+/* ПОДВАЛ */
+ 
+footer {
+  padding: 30px 0;
+  border-top: 1px solid var(--border);
+  background: #0B1218;
+}
+ 
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+ 
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+ 
+.footer-brand img {
+  width: 58px;
+  height: 58px;
+  object-fit: contain;
+  display: block;
+}
+ 
+.footer-brand-title {
+  color: var(--yellow);
+  font-size: 17px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  line-height: 1.3;
+  text-transform: uppercase;
+}
+ 
+footer p {
+  color: var(--muted);
+  font-size: 13px;
+}
+ 
+/* АДАПТИВНОСТЬ */
+ 
+@media(max-width:900px) {
+  .header-inner {
+    padding: 14px 0;
+    align-items: flex-start;
+    flex-direction: column;
+  }
+ 
+  nav {
+    justify-content: flex-start;
+    gap: 5px;
+  }
+ 
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+ 
+  .cards {
+    grid-template-columns: repeat(2,1fr);
+  }
+ 
+  .cadet-skills {
+    grid-template-columns: repeat(2,1fr);
+  }
+ 
+  .admission-box {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+ 
+@media(max-width:560px) {
+  section {
+    padding: 65px 0;
+  }
+ 
+  .hero {
+    min-height: 560px;
+  }
+ 
+  .hero-content {
+    padding: 75px 0;
+  }
+ 
+  .hero p {
+    font-size: 16px;
+  }
+ 
+  .cards,
+  .cadet-skills {
+    grid-template-columns: 1fr;
+  }
+ 
+  nav {
+    gap: 4px;
+  }
+ 
+  nav a {
+    font-size: 12px;
+    padding: 8px 10px;
+  }
+ 
+  .brand img {
+    width: 47px;
+    height: 47px;
+  }
+ 
+  .brand-title {
+    font-size: 20px;
+  }
+ 
+  .skill {
+    padding: 17px;
+  }
+ 
+  .cadet-description {
+    padding: 21px;
+  }
+ 
+  .mission p {
+    font-size: 17px;
+  }
+ 
+  .admission-action {
+    width: 100%;
+  }
+ 
+  .admission-action .btn {
+    width: 100%;
+    text-align: center;
+  }
+ 
+  .footer-inner {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+ 
+  .footer-brand img {
+    width: 48px;
+    height: 48px;
+  }
+ 
+  .footer-brand-title {
+    font-size: 14px;
+  }
 }
 </style>
 </head>
@@ -260,26 +712,31 @@ footer p{color:var(--muted);font-size:13px}
         <h3>Кадетское направление</h3>
         <p>Дисциплина, подготовка, командная работа и развитие лидерских качеств.</p>
       </article>
+ 
       <article class="card">
         <div class="card-icon">🏎</div>
         <h3>Спорт и активность</h3>
         <p>Физическое развитие, спортивные занятия, соревнования и новые увлечения.</p>
       </article>
+ 
       <article class="card">
         <div class="card-icon">🤝</div>
         <h3>Волонтёрство</h3>
         <p>Благотворительные инициативы, помощь людям и участие в социальных проектах.</p>
       </article>
+ 
       <article class="card">
         <div class="card-icon">🎬</div>
         <h3>Творчество и медиа</h3>
         <p>Съёмки, медиапроекты, творческие инициативы и участие в культурных мероприятиях.</p>
       </article>
+ 
       <article class="card">
         <div class="card-icon">🌊</div>
         <h3>Морская подготовка</h3>
         <p>Знакомство с морским делом, практическими навыками и профильными дисциплинами.</p>
       </article>
+ 
       <article class="card">
         <div class="card-icon">🏛</div>
         <h3>Общественная деятельность</h3>
@@ -358,10 +815,11 @@ footer p{color:var(--muted);font-size:13px}
  
 <footer>
   <div class="container footer-inner">
-    <div>
-      <div class="footer-brand">МУЦ</div>
-      <p>Молодёжный универсальный центр</p>
+    <div class="footer-brand">
+      <img src="logo.png" alt="Логотип МУЦ">
+      <div class="footer-brand-title">МОЛОДЁЖНЫЙ<br>УЧЕБНЫЙ ЦЕНТР</div>
     </div>
+ 
     <p>© 2026 МУЦ. Все права защищены.</p>
   </div>
 </footer>
@@ -372,11 +830,14 @@ const sections = [...document.querySelectorAll('main section[id]')];
  
 function setActive(id) {
   navLinks.forEach(link => {
-    link.classList.toggle('active', link.getAttribute('href') === '#' + id);
+    link.classList.toggle(
+      'active',
+      link.getAttribute('href') === '#' + id
+    );
   });
 }
  
-// При нажатии подсветка переключается сразу на выбранный раздел.
+// Подсветка при нажатии на пункт меню
 navLinks.forEach(link => {
   link.addEventListener('click', () => {
     const id = link.getAttribute('href').slice(1);
@@ -384,7 +845,7 @@ navLinks.forEach(link => {
   });
 });
  
-// При прокрутке подсветка следует за разделом на экране.
+// Подсветка активного раздела при прокрутке
 let ticking = false;
  
 function updateActiveSection() {
@@ -393,6 +854,7 @@ function updateActiveSection() {
  
   sections.forEach(section => {
     const rect = section.getBoundingClientRect();
+ 
     if (rect.top <= marker && rect.bottom > marker) {
       current = section.id;
     }
@@ -410,6 +872,8 @@ window.addEventListener('scroll', () => {
 }, { passive: true });
  
 window.addEventListener('load', updateActiveSection);
+window.addEventListener('hashchange', updateActiveSection);
+window.addEventListener('resize', updateActiveSection);
 </script>
  
 </body>
