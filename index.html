@@ -1,97 +1,111 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>МУЦ — Молодёжный универсальный центр</title>
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      background: #101010;
-      color: #fff;
-      font-family: Arial, sans-serif;
-    }
-    header {
-      padding: 24px 8%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      border-bottom: 1px solid #333;
-    }
-    .logo { font-size: 28px; font-weight: bold; color: #ffd400; }
-    nav a {
-      color: white;
-      text-decoration: none;
-      margin-left: 22px;
-    }
-    .hero {
-      min-height: 75vh;
-      padding: 100px 8%;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      background: linear-gradient(90deg, #101010, #25220d);
-    }
-    .hero span { color: #ffd400; font-weight: bold; }
-    h1 { font-size: clamp(42px, 7vw, 82px); margin: 20px 0; }
-    .hero p { color: #ccc; font-size: 19px; max-width: 600px; line-height: 1.6; }
-    .button {
-      display: inline-block;
-      margin-top: 30px;
-      padding: 15px 25px;
-      background: #ffd400;
-      color: #111;
-      text-decoration: none;
-      font-weight: bold;
-      width: fit-content;
-    }
-    section { padding: 70px 8%; }
-    h2 { font-size: 34px; margin-bottom: 25px; }
-    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
-    .card { background: #1d1d1d; padding: 28px; border: 1px solid #333; }
-    .card h3 { color: #ffd400; margin-bottom: 12px; }
-    footer { padding: 30px 8%; color: #999; border-top: 1px solid #333; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>МУЦ — Молодёжный универсальный центр</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#101010;color:white;font-family:Arial,sans-serif}
+header{height:85px;padding:0 8%;display:flex;align-items:center;
+justify-content:space-between;border-bottom:1px solid #333}
+.logo{font-size:30px;font-weight:900;color:#ffd400}
+nav{display:flex;gap:25px}
+nav a{color:white;text-decoration:none;font-size:14px}
+nav a:hover{color:#ffd400}
+.hero{min-height:570px;padding:100px 8%;display:flex;
+flex-direction:column;justify-content:center;
+background:linear-gradient(110deg,#111 55%,#332b08)}
+.tag{color:#ffd400;font-weight:bold;letter-spacing:3px;font-size:13px}
+h1{font-size:clamp(42px,7vw,78px);margin:25px 0;line-height:1.05}
+h1 span{color:#ffd400}
+.hero p{color:#ccc;max-width:570px;line-height:1.7;font-size:18px}
+.btn{display:inline-block;background:#ffd400;color:#111;
+padding:17px 25px;margin-top:30px;text-decoration:none;
+font-weight:bold;width:fit-content}
+section{padding:80px 8%}
+.section-tag{color:#ffd400;font-size:13px;letter-spacing:3px}
+h2{font-size:36px;margin:15px 0 35px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:#1d1d1d;padding:30px;border:1px solid #333;
+transition:.2s}
+.card:hover{border-color:#ffd400;transform:translateY(-4px)}
+.card .number{font-size:30px;color:#ffd400;font-weight:bold}
+.card h3{margin:18px 0 12px}
+.card p{color:#aaa;line-height:1.6}
+.about{background:#181818}
+.news-card{background:#202020;padding:30px;border-left:4px solid #ffd400}
+.news-card p{color:#aaa;margin-top:12px;line-height:1.6}
+.contacts{background:#181818}
+footer{padding:30px 8%;border-top:1px solid #333;color:#888}
+max-width:700px{
+header{padding:0 5%;height:auto;min-height:75px;flex-wrap:wrap;gap:15px;padding-top:15px;padding-bottom:15px}
+nav{gap:14px;flex-wrap:wrap}
+nav a{font-size:12px}
+.hero{padding:80px 6%;min-height:500px}
+section{padding:60px 6%}
+}
+</style>
 </head>
 <body>
-  <header>
-    <div class="logo">МУЦ</div>
-    <nav>
-      <a href="#about">О центре</a>
-      <a href="#events">Мероприятия</a>
-      <a href="#contacts">Контакты</a>
-    </nav>
-  </header>
 
-  <main>
-    <div class="hero">
-      <span>МОЛОДЁЖНЫЙ УНИВЕРСАЛЬНЫЙ ЦЕНТР</span>
-      <h1>ТВОЁ ВРЕМЯ.
-ТВОИ ВОЗМОЖНОСТИ.</h1>
-      <p>Пространство для развития, общения, творчества и новых достижений.</p>
-      <a class="button" href="#about">УЗНАТЬ О ЦЕНТРЕ</a>
-    </div>
+<header>
+<div class="logo">МУЦ.</div>
+<nav>
+<a href="#about">О центре</a>
+<a href="#directions">Направления</a>
+<a href="#news">Новости</a>
+<a href="#contacts">Контакты</a>
+</nav>
+</header>
 
-    <section id="about">
-      <h2>О центре</h2>
-      <p>МУЦ — место, где молодёжь может раскрывать свои способности, участвовать в проектах и находить единомышленников.</p>
-    </section>
+<main>
+<div class="hero">
+<div class="tag">МОЛОДЁЖНЫЙ УНИВЕРСАЛЬНЫЙ ЦЕНТР</div>
+<h1>ТВОЁ ВРЕМЯ.
+<span>ТВОИ ВОЗМОЖНОСТИ.</span></h1>
+<p>Пространство для развития, творчества, общения и новых достижений. Здесь начинается движение вперёд.</p>
+<a class="btn" href="#about">ОТКРЫТЬ МУЦ →</a>
+</div>
 
-    <section id="events">
-      <h2>Наши направления</h2>
-      <div class="cards">
-        <div class="card"><h3>Мероприятия</h3><p>События, встречи и интересные проекты.</p></div>
-        <div class="card"><h3>Новости</h3><p>Последние новости и события центра.</p></div>
-        <div class="card"><h3>Кадетский класс</h3><p>Информация для будущих кадетов и родителей.</p></div>
-      </div>
-    </section>
+<section id="about" class="about">
+<div class="section-tag">01 / О НАС</div>
+<h2>Больше, чем просто центр</h2>
+<p style="color:#bbb;line-height:1.8;max-width:750px">
+Молодёжный универсальный центр — пространство для инициатив,
+развития талантов, общения и реализации молодёжных проектов.
+</p>
+</section>
 
-    <section id="contacts">
-      <h2>Контакты</h2>
-      <p>Скоро здесь появятся адрес, телефон и ссылки на наши социальные сети.</p>
-    </section>
-  </main>
+  <section id="directions">
+<div class="section-tag">02 / НАШИ ВОЗМОЖНОСТИ</div>
+<h2>Направления деятельности</h2>
+<div class="cards">
+<div class="card"><div class="number">01</div><h3>Мероприятия</h3><p>Встречи, события, фестивали и интересные проекты.</p></div>
+<div class="card"><div class="number">02</div><h3>Новости</h3><p>Актуальные события и жизнь нашего центра.</p></div>
+<div class="card"><div class="number">03</div><h3>Кадетский класс</h3><p>Информация для будущих кадетов и родителей.</p></div>
+<div class="card"><div class="number">04</div><h3>Галерея</h3><p>Фотографии и видео с мероприятий центра.</p></div>
+</div>
+</section>
 
-  <footer>© 2026 МУЦ — Молодёжный универсальный центр</footer>
+<section id="news" class="about">
+<div class="section-tag">03 / МЕДИА</div>
+<h2>Новости МУЦ</h2>
+<div class="news-card">
+<h3>Скоро здесь появятся наши новости</h3>
+<p>В этом разделе будут публиковаться события, объявления и материалы из жизни центра.</p>
+</div>
+</section>
+
+<section id="contacts" class="contacts">
+<div class="section-tag">04 / СВЯЗЬ</div>
+<h2>Мы на связи</h2>
+
+<p style="color:#aaa;line-height:1.8">Скоро здесь появятся адрес, телефон и ссылки на наши социальные сети.</p>
+</section>
+</main>
+  
+<footer>© 2026 МУЦ — Молодёжный универсальный центр</footer>
 </body>
 </html>
