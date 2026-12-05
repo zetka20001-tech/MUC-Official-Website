@@ -209,6 +209,332 @@
     .btn-outline {
 
 
+max-width: 580px;
+    }
+
+    .admission-action {
+      flex-shrink: 0;
+    }
+
+    .news {
+      background: var(--bg);
+    }
+
+    .news-placeholder {
+      min-height: 160px;
+      border: 1px dashed var(--border);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 25px;
+      color: var(--muted);
+      background: var(--surface);
+    }
+
+    .contacts {
+      background: var(--surface);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+
+    .contact-item {
+      padding: 24px;
+      background: var(--surface-2);
+      border-radius: 7px;
+      border: 1px solid rgba(244,241,232,.08);
+    }
+
+    .contact-item strong {
+      display: block;
+      color: var(--yellow);
+      margin-bottom: 7px;
+    }
+
+    footer {
+      padding: 35px 0;
+      border-top: 1px solid var(--border);
+      background: #0B1218;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    footer p {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .footer-brand {
+      font-weight: 900;
+      color: var(--yellow);
+      font-size: 20px;
+    }
+
+    max-width: 850px {
+      .header-inner {
+        padding: 15px 0;
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      nav {
+        gap: 15px;
+      }
+
+      .about-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .cards {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .cadet-skills {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .admission-box {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+    }
+
+    max-width: 560px {
+      section {
+        padding: 65px 0;
+      }
+
+      .hero {
+        min-height: 560px;
+      }
+
+      .hero-content {
+        padding: 75px 0;
+      }
+
+      .hero p {
+        font-size: 16px;
+      }
+
+      .cards,
+      .cadet-skills,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      nav {
+        gap: 12px;
+      }
+
+      nav a {
+        font-size: 12px;
+      }
+
+      .nav-apply {
+        padding: 7px 10px;
+      }
+
+      .skill {
+        padding: 17px;
+      }
+
+      .cadet-description {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="container header-inner">
+    <a class="brand" href="#home">
+      <span class="brand-mark">⚓</span>
+      <span>
+        МУЦ
+        <small>МОЛОДЁЖНЫЙ УНИВЕРСАЛЬНЫЙ ЦЕНТР</small>
+      </span>
+    </a>
+
+    <nav>
+      <a href="#home">Главная</a>
+      <a href="#about">О центре</a>
+      <a href="#directions">Направления</a>
+      <a href="#cadets">Кадеты</a>
+      <a href="#news">Новости</a>
+      <a href="#contacts">Контакты</a>
+      <a class="nav-apply" href="#admission">Поступление</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-content">
+        <div class="eyebrow">Молодёжный универсальный центр</div>
+        <h1>
+          Место, где начинается
+          <span class="yellow">твоё движение</span>
+        </h1>
+        <p>
+          Развиваем способности, воспитываем характер,
+          объединяем активную молодёжь и открываем новые возможности.
+        </p>
+        <div class="buttons">
+          <a class="btn btn-yellow" href="#directions">Наши направления</a>
+          <a class="btn btn-outline" href="#about">О центре</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text">
+          <div class="section-heading">
+            <div class="eyebrow">Кто мы</div>
+            <h2>О молодёжном <span class="yellow">центре</span></h2>
+          </div>
+          <p>
+            Молодёжный универсальный центр — пространство для развития,
+            общения, творчества, спорта и общественной деятельности.
+
+
+</p>
+          <p>
+            Мы создаём условия, в которых молодые люди могут раскрывать
+            свои способности, получать новые знания, находить единомышленников
+            и участвовать в жизни общества.
+          </p>
+          <p>
+            Наша цель — помогать молодёжи становиться активнее,
+            самостоятельнее и увереннее в своих силах.
+          </p>
+        </div>
+
+        <div class="about-art">
+          <div>
+            <strong>МУЦ</strong>
+            <span>РАЗВИТИЕ · ЕДИНСТВО · БУДУЩЕЕ</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="features" id="directions">
+    <div class="container">
+      <div class="section-heading">
+        <div class="eyebrow">Наши возможности</div>
+        <h2>Возможности <span class="yellow">для каждого</span></h2>
+        <p>
+          В МУЦ каждый может найти направление по интересам,
+          попробовать себя в новом деле и получить полезный опыт.
+        </p>
+      </div>
+
+      <div class="cards">
+        <article class="card">
+          <div class="card-icon">⚓</div>
+          <h3>Кадетское направление</h3>
+          <p>Подготовка, дисциплина, командная работа и развитие лидерских качеств.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">🏎</div>
+          <h3>Спорт и активность</h3>
+          <p>Физическое развитие, соревнования и новые спортивные увлечения.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">🤝</div>
+          <h3>Волонтёрство</h3>
+          <p>Помощь людям, благотворительные инициативы и социальные проекты.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">🎬</div>
+          <h3>Творчество и медиа</h3>
+          <p>Участие в съёмках, проектах, мероприятиях и создании медиаконтента.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">🌊</div>
+          <h3>Морская подготовка</h3>
+          <p>Знакомство с морским делом, дисциплинами и практическими навыками.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">🏛</div>
+          <h3>Общественная деятельность</h3>
+          <p>Участие в городских событиях, социальных и патриотических проектах.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="cadet-section" id="cadets">
+    <div class="container">
+      <div class="section-heading">
+        <div class="eyebrow">Кадетский класс МУЦ</div>
+        <h2>Будущие лидеры, <span class="yellow">защитники и герои</span></h2>
+      </div>
+
+      <p class="cadet-intro">
+        Привет! Мы готовим будущих лидеров, защитников и героев!
+        Наши кадеты — это универсальные бойцы с широким спектром навыков:
+      </p>
+
+      <div class="cadet-skills">
+        <div class="skill"><span>⚓</span> Морская подготовка и кадетские дисциплины</div>
+        <div class="skill"><span>🏎</span> Картинг</div>
+        <div class="skill"><span>🤿</span> Дайвинг</div>
+        <div class="skill"><span>🪂</span> Прыжки с парашютом</div>
+        <div class="skill"><span>🚑</span> Тактическая медицина</div>
+        <div class="skill"><span>🌊</span> Спасение на воде</div>
+      </div>
+
+      <div class="cadet-description">
+        <p>
+          Но МУЦ — это не только дисциплина и спорт.
+        </p>
+        <p>
+          Наши ребята активно занимаются благотворительностью и волонтёрством,
+          участвуют в социальных проектах, помогают в проведении массовых
+          мероприятий по приглашению администраций, музеев и организаций.
+        </p>
+        <p>
+          📺 Кадеты МУЦ снимаются в роликах для телевидения, музыкальных клипах,
+          участвуют в исторических реконструкциях и патриотических акциях.
+        </p>
+      </div>
+
+      <div class="mission">
+        <h3>Наша миссия</h3>
+        <p>
+          Наша миссия — воспитать сильных, умных и добрых граждан своей страны,
+          которые готовы помогать и защищать.
+        </p>
+        <p class="yellow">
+          📌 Присоединяйтесь к нам!
+          Вместе мы с
+
+
 border-color: var(--yellow);
       color: var(--yellow);
     }
@@ -417,327 +743,103 @@ border-color: var(--yellow);
       color: var(--muted);
 
 
-</p>
+оздаем будущее, которым будем гордиться!
+        </p>
+      </div>
+
+      <div class="buttons" style="margin-top:30px">
+        <a class="btn btn-yellow" href="#admission">Подать заявку в кадетский класс</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="admission" id="admission">
+    <div class="container">
+      <div class="admission-box">
+        <div>
+          <div class="eyebrow">Стань частью МУЦ</div>
+          <h2>Хочешь стать <span class="yellow">кадетом?</span></h2>
           <p>
-            Мы создаём условия, в которых молодые люди могут раскрывать
-            свои способности, получать новые знания, находить единомышленников
-            и участвовать в жизни общества.
-          </p>
-          <p>
-            Наша цель — помогать молодёжи становиться активнее,
-            самостоятельнее и увереннее в своих силах.
+            Сделай первый шаг! Заполни заявку на поступление в кадетский класс
+            Молодёжного универсального центра.
           </p>
         </div>
 
-        <div class="about-art">
-          <div>
-            <strong>МУЦ</strong>
-            <span>РАЗВИТИЕ · ЕДИНСТВО · БУДУЩЕЕ</span>
-          </div>
+        <div class="admission-action">
+          <a
+            class="btn btn-yellow"
+            href="https://forms.yandex.ru/u/68206ed5f47e7313008245f1/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Подать заявку ↗
+          </a>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="features" id="directions">
+  <section class="news" id="news">
     <div class="container">
       <div class="section-heading">
-        <div class="eyebrow">Наши возможности</div>
-        <h2>Возможности <span class="yellow">для каждого</span></h2>
+        <div class="eyebrow">Будьте в курсе</div>
+        <h2>Новости и <span class="yellow">события</span></h2>
         <p>
-          В МУЦ каждый может найти направление по интересам,
-          попробовать себя в новом деле и получить полезный опыт.
+          Здесь будут публиковаться новости центра, фотографии,
+          видеоматериалы и информация о предстоящих мероприятиях.
         </p>
       </div>
 
-      <div class="cards">
-        <article class="card">
-          <div class="card-icon">⚓</div>
-          <h3>Кадетское направление</h3>
-          <p>Подготовка, дисциплина, командная работа и развитие лидерских качеств.</p>
-        </article>
-
-        <article class="card">
-          <div class="card-icon">🏎</div>
-          <h3>Спорт и активность</h3>
-          <p>Физическое развитие, соревнования и новые спортивные увлечения.</p>
-        </article>
-
-        <article class="card">
-          <div class="card-icon">🤝</div>
-          <h3>Волонтёрство</h3>
-          <p>Помощь людям, благотворительные инициативы и социальные проекты.</p>
-        </article>
-
-        <article class="card">
-          <div class="card-icon">🎬</div>
-          <h3>Творчество и медиа</h3>
-          <p>Участие в съёмках, проектах, мероприятиях и создании медиаконтента.</p>
-        </article>
-
-        <article class="card">
-          <div class="card-icon">🌊</div>
-          <h3>Морская подготовка</h3>
-          <p>Знакомство с морским делом, дисциплинами и практическими навыками.</p>
-        </article>
-
-        <article class="card">
-          <div class="card-icon">🏛</div>
-          <h3>Общественная деятельность</h3>
-          <p>Участие в городских событиях, социальных и патриотических проектах.</p>
-        </article>
+      <div class="news-placeholder">
+        <div>
+          <div style="font-size:35px;margin-bottom:10px">📢</div>
+          <strong>Скоро здесь появятся новости МУЦ</strong>
+          <p style="margin-top:7px">Раздел подготовлен для будущих публикаций.</p>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="cadet-section" id="cadets">
+  <section class="contacts" id="contacts">
     <div class="container">
       <div class="section-heading">
-        <div class="eyebrow">Кадетский класс МУЦ</div>
-        <h2>Будущие лидеры, <span class="yellow">защитники и герои</span></h2>
-      </div>
-
-      <p class="cadet-intro">
-        Привет! Мы готовим будущих лидеров, защитников и героев!
-        Наши кадеты — это универсальные бойцы с широким спектром навыков:
-      </p>
-
-      <div class="cadet-skills">
-        <div class="skill"><span>⚓</span> Морская подготовка и кадетские дисциплины</div>
-        <div class="skill"><span>🏎</span> Картинг</div>
-        <div class="skill"><span>🤿</span> Дайвинг</div>
-        <div class="skill"><span>🪂</span> Прыжки с парашютом</div>
-        <div class="skill"><span>🚑</span> Тактическая медицина</div>
-        <div class="skill"><span>🌊</span> Спасение на воде</div>
-      </div>
-
-      <div class="cadet-description">
+        <div class="eyebrow">Свяжитесь с нами</div>
+        <h2>Контакты <span class="yellow">МУЦ</span></h2>
         <p>
-          Но МУЦ — это не только дисциплина и спорт.
-        </p>
-        <p>
-          Наши ребята активно занимаются благотворительностью и волонтёрством,
-          участвуют в социальных проектах, помогают в проведении массовых
-          мероприятий по приглашению администраций, музеев и организаций.
-        </p>
-        <p>
-          📺 Кадеты МУЦ снимаются в роликах для телевидения, музыкальных клипах,
-          участвуют в исторических реконструкциях и патриотических акциях.
+          Хотите узнать больше о центре, направлениях или поступлении
+          в кадетский класс? Следите за обновлениями сайта.
         </p>
       </div>
 
-      <div class="mission">
-        <h3>Наша миссия</h3>
-        <p>
-          Наша миссия — воспитать сильных, умных и добрых граждан своей страны,
-          которые готовы помогать и защищать.
-        </p>
-        <p class="yellow">
-          📌 Присоединяйтесь к нам!
-          Вместе мы с
+      <div class="contact-grid">
+        <div class="contact-item">
+          <strong>Молодёжный универсальный центр</strong>
+          <p>МУЦ — пространство возможностей и развития молодёжи.</p>
+        </div>
 
+        <div class="contact-item">
+          <strong>Поступление в кадетский класс</strong>
+          <p>
+            <a class="yellow" href="https://forms.yandex.ru/u/68206ed5f47e7313008245f1/" target="_blank" rel="noopener noreferrer">
+              Открыть форму подачи заявки ↗
+            </a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-max-width: 580px;
-    }
+</main>
 
-    .admission-action {
-      flex-shrink: 0;
-    }
-
-    .news {
-      background: var(--bg);
-    }
-
-    .news-placeholder {
-      min-height: 160px;
-      border: 1px dashed var(--border);
-      border-radius: 8px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      padding: 25px;
-      color: var(--muted);
-      background: var(--surface);
-    }
-
-    .contacts {
-      background: var(--surface);
-    }
-
-    .contact-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 18px;
-    }
-
-    .contact-item {
-      padding: 24px;
-      background: var(--surface-2);
-      border-radius: 7px;
-      border: 1px solid rgba(244,241,232,.08);
-    }
-
-    .contact-item strong {
-      display: block;
-      color: var(--yellow);
-      margin-bottom: 7px;
-    }
-
-    footer {
-      padding: 35px 0;
-      border-top: 1px solid var(--border);
-      background: #0B1218;
-    }
-
-    .footer-inner {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 20px;
-      flex-wrap: wrap;
-    }
-
-    footer p {
-      color: var(--muted);
-      font-size: 13px;
-    }
-
-    .footer-brand {
-      font-weight: 900;
-      color: var(--yellow);
-      font-size: 20px;
-    }
-
-    max-width: 850px {
-      .header-inner {
-        padding: 15px 0;
-        align-items: flex-start;
-        flex-direction: column;
-      }
-
-      nav {
-        gap: 15px;
-      }
-
-      .about-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .cards {
-        grid-template-columns: repeat(2, 1fr);
-      }
-
-      .cadet-skills {
-        grid-template-columns: repeat(2, 1fr);
-      }
-
-      .admission-box {
-        align-items: flex-start;
-        flex-direction: column;
-      }
-    }
-
-    max-width: 560px {
-      section {
-        padding: 65px 0;
-      }
-
-      .hero {
-        min-height: 560px;
-      }
-
-      .hero-content {
-        padding: 75px 0;
-      }
-
-      .hero p {
-        font-size: 16px;
-      }
-
-      .cards,
-      .cadet-skills,
-      .contact-grid {
-        grid-template-columns: 1fr;
-      }
-
-      nav {
-        gap: 12px;
-      }
-
-      nav a {
-        font-size: 12px;
-      }
-
-      .nav-apply {
-        padding: 7px 10px;
-      }
-
-      .skill {
-        padding: 17px;
-      }
-
-      .cadet-description {
-        padding: 20px;
-      }
-    }
-  </style>
-</head>
-
-<body>
-
-<header>
-  <div class="container header-inner">
-    <a class="brand" href="#home">
-      <span class="brand-mark">⚓</span>
-      <span>
-        МУЦ
-        <small>МОЛОДЁЖНЫЙ УНИВЕРСАЛЬНЫЙ ЦЕНТР</small>
-      </span>
-    </a>
-
-    <nav>
-      <a href="#home">Главная</a>
-      <a href="#about">О центре</a>
-      <a href="#directions">Направления</a>
-      <a href="#cadets">Кадеты</a>
-      <a href="#news">Новости</a>
-      <a href="#contacts">Контакты</a>
-      <a class="nav-apply" href="#admission">Поступление</a>
-    </nav>
+<footer>
+  <div class="container footer-inner">
+    <div>
+      <div class="footer-brand">МУЦ ⚓</div>
+      <p>Молодёжный универсальный центр</p>
+    </div>
+    <p>© 2026 МУЦ. Все права защищены.</p>
   </div>
-</header>
+</footer>
 
-<main>
-
-  <section class="hero" id="home">
-    <div class="container">
-      <div class="hero-content">
-        <div class="eyebrow">Молодёжный универсальный центр</div>
-        <h1>
-          Место, где начинается
-          <span class="yellow">твоё движение</span>
-        </h1>
-        <p>
-          Развиваем способности, воспитываем характер,
-          объединяем активную молодёжь и открываем новые возможности.
-        </p>
-        <div class="buttons">
-          <a class="btn btn-yellow" href="#directions">Наши направления</a>
-          <a class="btn btn-outline" href="#about">О центре</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="about">
-    <div class="container">
-      <div class="about-grid">
-        <div class="about-text">
-          <div class="section-heading">
-            <div class="eyebrow">Кто мы</div>
-            <h2>О молодёжном <span class="yellow">центре</span></h2>
-          </div>
-          <p>
-            Молодёжный универсальный центр — пространство для развития,
-            общения, творчества, спорта и общественной деятельности.
+</body>
+</html>
